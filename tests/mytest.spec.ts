@@ -4,11 +4,13 @@ import {test, expect } from "@playwright/test"
 // page is subset of browser 
 // whenever we use fixture we need to wrap in curly braces 
 
+// in single test we have only one assertion -> we can write but there is problem of hard and soft assertions 
 test("verify the page title" ,  async ({page}) => {
 
-    page.goto("https://testautomationpractice.blogspot.com/") ; // open the url on page 
+    await page.goto("https://testautomationpractice.blogspot.com/") ; // open the url on page 
     let Title : String =  await page.title() ; 
     console.log(Title);
-    let flag = expect(page).toHaveTitle("Automation Testing Practice") ; // boolean 
+    await expect(page).toHaveTitle("Automation Testing Practice");
+    console.log("Title matched");
     
 });
