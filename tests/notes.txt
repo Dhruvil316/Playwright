@@ -1,0 +1,8 @@
+playwright gives preference to thier own locators 
+then css 
+and then xpath 
+---------------------------------------------------
+Locators work based on DOM 
+DOM made from the HTML 
+
+DOM -> tree like structure ( inspect mode ), is interface 
