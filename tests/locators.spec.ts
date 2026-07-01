@@ -28,13 +28,19 @@ test("Verify playwright built in locators", async ({ page }) => {
 
   console.log("done operation");
 
+
   // 3) .getByRole() -> to locate by implicit and explicit acessibility attributes
   // role locators include -> btns , checkbox, lists, tables and many more
   // follow W3C specs for ARIA role
 
+
+  // implicit -> tag name and role is same 
+  // explicit -> role and tag are different i.e checkbox - input , heading-h3 
+
   const tools: Locator = page.getByRole("link", { name: "Web inputs" });
   await tools.click();
 
+  console.log(await page.url());
   await expect(page).toHaveURL(/inputs/);
 
   const h1: Locator = page.getByRole("heading", {

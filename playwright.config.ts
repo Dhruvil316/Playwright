@@ -70,6 +70,22 @@ export default defineConfig({
     // },
   ],
 
+  /* UNCOMMENT THIS TO RUN ZOMATO
+
+  projects: [
+    {
+      name: "Google Chrome",
+      use: {
+        ...devices["Desktop Chrome"],
+        channel: "chrome",
+        headless: false,
+      },
+    },
+  ],
+
+  */ 
+
+
   /* Run your local dev server before starting the tests */
   // webServer: {
   //   command: 'npm run start',

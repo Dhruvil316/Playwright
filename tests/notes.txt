@@ -1,8 +1,40 @@
-playwright gives preference to thier own locators 
-then css 
-and then xpath 
----------------------------------------------------
-Locators work based on DOM 
-DOM made from the HTML 
-
-DOM -> tree like structure ( inspect mode ), is interface 
+| HTML Element              | **Implicit ARIA Role**                                |
+| ------------------------- | ----------------------------------------------------- |
+| `<button>`                | `button`                                              |
+| `<a href="...">`          | `link`                                                |
+| `<input type="button">`   | `button`                                              |
+| `<input type="submit">`   | `button`                                              |
+| `<input type="reset">`    | `button`                                              |
+| `<input type="checkbox">` | `checkbox`                                            |
+| `<input type="radio">`    | `radio`                                               |
+| `<input type="email">`    | `textbox`                                             |
+| `<input type="password">` | `textbox`                                             |
+| `<input type="text">`     | `textbox`                                             |
+| `<input type="search">`   | `searchbox`                                           |
+| `<input type="number">`   | `spinbutton`                                          |
+| `<input type="range">`    | `slider`                                              |
+| `<input type="file">`     | `button`                                              |
+| `<textarea>`              | `textbox`                                             |
+| `<select>`                | `combobox` *(single-select)* / `listbox` *(multiple)* |
+| `<option>`                | `option`                                              |
+| `<optgroup>`              | `group`                                               |
+| `<ul>`                    | `list`                                                |
+| `<ol>`                    | `list`                                                |
+| `<li>`                    | `listitem`                                            |
+| `<table>`                 | `table`                                               |
+| `<thead>`                 | `rowgroup`                                            |
+| `<tbody>`                 | `rowgroup`                                            |
+| `<tfoot>`                 | `rowgroup`                                            |
+| `<tr>`                    | `row`                                                 |
+| `<th>`                    | `columnheader` *(or `rowheader` when applicable)*     |
+| `<td>`                    | `cell`                                                |
+| `<img alt="...">`         | `img`                                                 |
+| `<form>`                  | `form` *(when it has an accessible name)*             |
+| `<nav>`                   | `navigation`                                          |
+| `<header>`                | `banner`                                              |
+| `<footer>`                | `contentinfo`                                         |
+| `<main>`                  | `main`                                                |
+| `<aside>`                 | `complementary`                                       |
+| `<section>`               | `region` *(if it has an accessible name)*             |
+| `<article>`               | `article`                                             |
+| `<dialog>`                | `dialog`                                              |
