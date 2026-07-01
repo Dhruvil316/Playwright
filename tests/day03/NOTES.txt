@@ -1,0 +1,3 @@
+first use built in locators 
+then css 
+then Xpath 
