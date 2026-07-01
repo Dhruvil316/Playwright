@@ -28,7 +28,7 @@ test("filter", async ({ page }) => {
     .allTextContents() ; 
   console.log("Rows in BookTable : ", rows_count);
 
-  NOTE : 
+//   NOTE : 
 //   page.getByRole() -> looks for accessible name 
 //   we can give accessible name by : aria-label="Book Table" or aria-labelledby
 //   Now you can write
@@ -40,5 +40,6 @@ test("filter", async ({ page }) => {
 // <h2 id="books">Book Table</h2>
 // <table aria-labelledby="books">
 
-//   await page.waitForTimeout(2000); // hard wait for 5 second
+  await page.waitForTimeout(2000); // hard wait for 5 second
+
 });
